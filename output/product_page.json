@@ -1,0 +1,76 @@
+{
+  "page_type": "product",
+  "template_id": "PRODUCT_PAGE_V1",
+  "product_name": "GlowBoost Vitamin C Serum",
+  "generated_at": "2026-06-15T18:06:18.358294+00:00",
+  "hero": {
+    "tagline": "Brighten, Protect & Revive Oily & Combination Skin",
+    "category": "Skincare Serum",
+    "skin_types": [
+      "Oily",
+      "Combination"
+    ]
+  },
+  "ingredients": {
+    "items": [
+      {
+        "ingredient": "Vitamin C",
+        "role": "Antioxidant — brightens and protects",
+        "concentration": "10% Vitamin C"
+      },
+      {
+        "ingredient": "Hyaluronic Acid",
+        "role": "Humectant — draws moisture into the skin",
+        "concentration": null
+      }
+    ]
+  },
+  "benefits": {
+    "items": [
+      {
+        "benefit": "Brightening",
+        "description": "Visibly evens skin tone and adds a natural radiance over time."
+      },
+      {
+        "benefit": "Fades dark spots",
+        "description": "Targets hyperpigmentation and post-acne marks with consistent use."
+      }
+    ]
+  },
+  "usage": {
+    "raw": "Apply 2–3 drops in the morning before sunscreen",
+    "steps": [
+      "Apply 2–3 drops in the morning",
+      "Sunscreen"
+    ],
+    "best_time": "Morning"
+  },
+  "safety": {
+    "side_effects": "Mild tingling for sensitive skin",
+    "warnings": [
+      "Patch test on inner wrist before first use if you have sensitive skin.",
+      "Mild tingling upon application is normal; discontinue if burning persists.",
+      "Always follow with SPF 30+ sunscreen when using Vitamin C in the morning."
+    ],
+    "suitable_for": [
+      "Oily",
+      "Combination"
+    ]
+  },
+  "pricing": {
+    "price": 699.0,
+    "currency": "INR",
+    "display": "₹699",
+    "per_drop_cost": "₹7.77",
+    "value_signal": "Budget-friendly"
+  },
+  "skin_type": {
+    "recommended_for": [
+      "Oily",
+      "Combination"
+    ],
+    "not_recommended_for": [
+      "Very dry skin (may need extra moisturiser alongside)"
+    ]
+  }
+}

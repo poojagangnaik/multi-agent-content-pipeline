@@ -1,0 +1,105 @@
+{
+  "page_type": "comparison",
+  "template_id": "COMPARISON_PAGE_V1",
+  "generated_at": "2026-06-15T18:06:18.358308+00:00",
+  "products": {
+    "product_a": {
+      "name": "GlowBoost Vitamin C Serum",
+      "concentration": "10% Vitamin C",
+      "key_ingredients": [
+        "Vitamin C",
+        "Hyaluronic Acid"
+      ],
+      "benefits": [
+        "Brightening",
+        "Fades dark spots"
+      ],
+      "skin_type": [
+        "Oily",
+        "Combination"
+      ],
+      "price_inr": 699.0
+    },
+    "product_b": {
+      "name": "LuminaX Vitamin C Brightening Serum",
+      "concentration": "5% Vitamin C (Ascorbyl Glucoside)",
+      "skin_type": [
+        "All Skin Types"
+      ],
+      "key_ingredients": [
+        "Ascorbyl Glucoside",
+        "Hyaluronic Acid",
+        "Aloe Vera"
+      ],
+      "benefits": [
+        "Brightening",
+        "Soothing",
+        "Hydration"
+      ],
+      "how_to_use": "Apply morning and evening on cleansed skin",
+      "side_effects": "Generally well-tolerated; rare cases of mild dryness",
+      "price_inr": 1199,
+      "brand": "LuminaX Labs",
+      "form": "Water-based serum"
+    }
+  },
+  "comparison_axes": [
+    {
+      "axis": "price",
+      "product_a_value": "₹699",
+      "product_b_value": "₹1199",
+      "winner": "GlowBoost Vitamin C Serum"
+    },
+    {
+      "axis": "vitamin_c_concentration",
+      "product_a_value": "10% Vitamin C",
+      "product_b_value": "5% Vitamin C (Ascorbyl Glucoside)",
+      "winner": "GlowBoost Vitamin C Serum",
+      "note": "L-Ascorbic Acid (pure Vitamin C) is more potent than Ascorbyl Glucoside"
+    },
+    {
+      "axis": "skin_type_coverage",
+      "product_a_value": "Oily, Combination",
+      "product_b_value": "All Skin Types",
+      "winner": "LuminaX Vitamin C Brightening Serum"
+    },
+    {
+      "axis": "ingredient_quality",
+      "product_a_value": "Vitamin C, Hyaluronic Acid",
+      "product_b_value": "Ascorbyl Glucoside, Hyaluronic Acid, Aloe Vera",
+      "winner": "GlowBoost Vitamin C Serum",
+      "note": "Pure L-Ascorbic Acid + HA is a clinically-backed combination"
+    },
+    {
+      "axis": "number_of_benefits",
+      "product_a_value": "2 (Brightening, Fades dark spots)",
+      "product_b_value": "3 (Brightening, Soothing, Hydration)",
+      "winner": "LuminaX Vitamin C Brightening Serum"
+    },
+    {
+      "axis": "tolerability",
+      "product_a_value": "May cause mild tingling on sensitive skin",
+      "product_b_value": "Generally well-tolerated across all types",
+      "winner": "LuminaX Vitamin C Brightening Serum"
+    }
+  ],
+  "ingredient_diff": {
+    "shared": [
+      "Hyaluronic Acid"
+    ],
+    "only_in_a": [
+      "Vitamin C"
+    ],
+    "only_in_b": [
+      "Aloe Vera",
+      "Ascorbyl Glucoside"
+    ]
+  },
+  "verdict": {
+    "summary": "GlowBoost Vitamin C Serum wins on potency and price — ideal for oily or combination skin targeting dark spots. LuminaX Vitamin C Brightening Serum is gentler and suits a wider audience but costs significantly more.",
+    "recommended_for": {
+      "GlowBoost Vitamin C Serum": "Budget-conscious users with oily/combination skin targeting brightening and dark spots",
+      "LuminaX Vitamin C Brightening Serum": "Sensitive or dry skin users who prioritise tolerability over potency"
+    }
+  }
+}
